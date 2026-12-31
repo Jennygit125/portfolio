@@ -10,14 +10,14 @@ export const AboutSection = () =>{
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 ">
                 <div className="space-y-6 text-left">
-                    <h3 className="text-2xl font-semibold ">Passionate Developer/engineer</h3>
+                    <h3 className="text-2xl font-semibold ">Passionate Developer/engineer and cyberSecurity enthusiast</h3>
                     
                     <span className="text-justify">
                     <p className="text-muted-foreground items-center">
                         I specialize in creating fast and responsive web applications designing secure web apps from frontend to the backend using modern technologies.<br/> <br/>
                     </p>
                     <p className="text-muted-foreground">
-                        I'm also a problem solver the type of guy that loves a challenge be it fixing bug's or learning new techniques and technologies. 
+                        I'm also a problem solver that loves a challenge be it fixing bug's or learning new techniques and technologies. 
                         I am passionate about continuous improvement and strive for excellence in everything I do. I am always looking for ways to learn and grow, both personally and professionally.<br/>
                         <br/>
 
