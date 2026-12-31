@@ -1,4 +1,4 @@
-import { Briefcase, Code, ShieldCogIcon, User } from "lucide-react"
+import { Briefcase, Code, Download, ShieldCogIcon, User } from "lucide-react"
 import { TiltCard } from "./TiltCard"
 
 const features = [
@@ -66,11 +66,13 @@ export const AboutSection = () => {
                             </a>
 
                             <a
-                                href="#contact"
-                                className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
-                                aria-label="Contact me to request my CV"
+                                href="/Eniola_Bakre_Software_Developer_CV.pdf"
+                                download="Eniola_Bakre_Software_Developer_CV.pdf"
+                                className="inline-flex items-center justify-center gap-2 px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+                                aria-label="Download Bakre Eniola's CV (PDF)"
                             >
-                                Request CV
+                                <Download className="h-4 w-4" aria-hidden="true" />
+                                Download CV
                             </a>
                         </div>
                     </div>

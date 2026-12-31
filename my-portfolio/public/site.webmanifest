@@ -1,0 +1,21 @@
+{
+  "name": "The Thrill | Portfolio",
+  "short_name": "The Thrill",
+  "description": "Portfolio of Bakre Eniola Dahud (The Thrill), a full-stack web developer building fast, responsive React and Vite applications.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050a14",
+  "theme_color": "#6e5dc7",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

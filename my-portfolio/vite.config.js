@@ -9,14 +9,14 @@ export default defineConfig(({ mode }) => {
   const rootDir = fileURLToPath(new URL('.', import.meta.url));
   const env = loadEnv(mode, rootDir, '');
   
-  const baseUrl = env.VITE_SITE_URL || 'https://portfolio-two-ecru-78.vercel.app/';
+  const baseUrl = (env.VITE_SITE_URL || 'https://bakreeniola.dev').replace(/\/+$/, '');
 
   return {
     plugins: [
       react(),
       tailwindcss(),
       ViteSitemap({
-        baseUrl,
+        hostname: baseUrl,
         routes: ['/'],
         generateRobotsTxt: true,
         robots: [
@@ -31,8 +31,8 @@ export default defineConfig(({ mode }) => {
         minify: true,
         inject: {
           data: {
-            title: 'The Thrill | Junior Full-Stack Web Developer',
-            description: 'Portfolio and project showcase of Bakre Eniola Dahud (The Thrill), a junior full-stack web developer specializing in fast, secure web applications.',
+            title: 'The Thrill | Full-Stack Web Developer',
+            description: 'Portfolio and project showcase of Bakre Eniola Dahud (The Thrill), a full-stack web developer specializing in fast, secure web applications.',
           },
         },
       }),
