@@ -1,5 +1,5 @@
 
-import { Briefcase, CloudCog, Code, ShieldCog, ShieldCogIcon, User } from "lucide-react"
+import { Briefcase, Code, ShieldCogIcon, User } from "lucide-react"
 
 export const AboutSection = () =>{
     return<section id="about" className="py-24 px-4 relative">
