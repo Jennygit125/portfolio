@@ -236,3 +236,86 @@ textarea:focus-visible {
   padding: 0;
   text-align: center;
  }
+
+ /* ----------------------------------------------------------------- */
+ /*  3D helpers (hero planet)                                          */
+ /* ----------------------------------------------------------------- */
+ .hero-3d {
+ perspective: 1200px;
+ }
+
+ .hero-3d-glow {
+ border-radius: 9999px;
+ filter: blur(70px);
+ background: radial-gradient(
+   circle at 50% 45%,
+   rgba(var(--primary), 0.32) 0%,
+   rgba(var(--primary), 0.12) 42%,
+   transparent 72%
+ );
+ animation: glow-breathe 7s ease-in-out infinite;
+ }
+
+ @keyframes glow-breathe {
+ 0%,
+ 100% {
+   opacity: 0.75;
+   transform: scale(0.96);
+ }
+ 50% {
+   opacity: 1;
+   transform: scale(1.05);
+ }
+ }
+
+ /* Depth-layered 3D tilt cards */
+ .tilt-card {
+ position: relative;
+ transform-style: preserve-3d;
+ transform: perspective(900px) rotateX(0deg) rotateY(0deg);
+ transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.45s ease;
+ will-change: transform;
+ }
+ .tilt-card-inner {
+ height: 100%;
+ transform-style: preserve-3d;
+ }
+ .tilt-card-shadow {
+ box-shadow: 0 18px 40px -22px rgba(15, 23, 42, 0.35);
+ border-radius: 0.75rem;
+ }
+ .dark .tilt-card-shadow {
+ box-shadow: 0 22px 48px -22px rgba(0, 0, 0, 0.75);
+ }
+ /* Soft sheen that follows the pointer */
+ .tilt-card::after {
+ content: "";
+ position: absolute;
+ inset: 0;
+ border-radius: inherit;
+ pointer-events: none;
+ opacity: 0;
+ transition: opacity 0.35s ease;
+ background: radial-gradient(
+    320px circle at var(--tilt-x, 50%) var(--tilt-y, 50%),
+    rgba(var(--primary), 0.22),
+    transparent 65%
+ );
+ }
+ .tilt-card:hover::after {
+ opacity: 1;
+ }
+ .tilt-card:hover {
+ z-index: 5;
+ }
+ .tilt-card-flat {
+ box-shadow: none;
+ }
+
+ @media (prefers-reduced-motion: reduce) {
+ .hero-3d-glow,
+ .tilt-card {
+   animation: none;
+   transition: none;
+ }
+ }
