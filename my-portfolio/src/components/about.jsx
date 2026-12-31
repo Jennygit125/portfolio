@@ -92,7 +92,22 @@ export const AboutSection = () =>{
                     </div>
                     </div>
                     </div>
+
+                    <div className="gradient-border p-6 card-hover">
+                        <div className="flex items-start gap-4">
+                    <div className="p-3 rounded-full bg-primary/10">
                     
+                    <shield-cog className="h-6 w-6 text-primary"/>
+                    </div>
+                    <div className="text-left">
+                        <h4 className="font-semibold text-lg">Cybersecurity</h4>
+                        
+                        <p className="text-muted-foreground">
+                            Keeping your electronic records and finances safe and compliant
+                        </p>
+                    </div>
+                    </div>
+                    </div>
 
                 </div>
                 </div>
