@@ -1,5 +1,5 @@
 
-import { Briefcase, Code, User, shield-cog } from "lucide-react"
+import { Briefcase, Code, User, cloud-cog } from "lucide-react"
 
 export const AboutSection = () =>{
     return<section id="about" className="py-24 px-4 relative">
@@ -97,7 +97,7 @@ export const AboutSection = () =>{
                         <div className="flex items-start gap-4">
                     <div className="p-3 rounded-full bg-primary/10">
                     
-                    <shield-cog className="h-6 w-6 text-primary"/>
+                    <cloud-cog className="h-6 w-6 text-primary"/>
                     </div>
                     <div className="text-left">
                         <h4 className="font-semibold text-lg">Cybersecurity</h4>
